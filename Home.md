@@ -21,4 +21,4 @@ Moreover, it is a template maintain by e-constellatio<sup>©</sup>, indeed that'
 
 ### How to contribute ?
 
-To contribute you juste need to [contact us](contact-libra@e-constellatio.fr) and accept CODE_OF_CONDUCT and rules.
+To contribute you juste need to fork project and open a pull request. If you're lost, don't hesitate to [contact us](mailto:contact-libra@e-constellatio.fr).
