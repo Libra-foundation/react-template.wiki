@@ -34,7 +34,7 @@ This table list all rejected demands :
 
 ## About ESLint rules
 
-This documentation hold an exhaustive list of all rules implements in this template. If we forgot something in documentation, do not hesitate to [contact us](contact-libra@e-constellatio.fr) or open an issue.
+This documentation hold a non-exhaustive list of all rules implements in this template. If we forgot something in documentation, do not hesitate to [contact us](contact-libra@e-constellatio.fr) or open an issue.
 
 ❗ Disclaimer ❗ Implemented rules given by `eslint-plugin-react` will not explicate in this wiki. To know more about these rules, please refer to [official documentation](https://www.npmjs.com/package/eslint-plugin-react) of this plugin.
 
