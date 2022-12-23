@@ -1,3 +1,9 @@
+<div align="center">
+    <h1>
+       About ESLint 
+    </h1>
+</div>
+
 ## What's ESLint?
 
 ESLint is an analyzing tool that checks if your code respects a list of rules that you defined. It's really useful because this compels developers to code as one mind that you define. It's to avoid bad practices and keep time because your pull request will not disapprove too many times.
