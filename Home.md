@@ -1,5 +1,5 @@
 <div align="center">
-    <img alt="React template" src="./src/Assets/ReactTemplateLogo.svg" height="200px"/>
+    <img alt="React template" src="https://github.com/Libra-foundation/react-template/blob/main/src/Assets/ReactTemplateLogo.svg" height="200px"/>
     <h1>Learn more about template</h1>
 </div>
 
