@@ -1,4 +1,5 @@
 <div align="center">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/eslint/eslint-original.svg" alt="ESLint logo" height="150px"/>
     <h1>
        About ESLint 
     </h1>
@@ -43,73 +44,138 @@ This documentation hold a non-exhaustive list of all rules enabled in this templ
 
 Leading and trailing underscore are always forbidden.
 
-- Class methods, object literals properties, object literal methods and type methods : Must be in camel case.
+- Destructured variables and parameters : Haven't any convention
 ```Typescript
-class Employee {
-
-    getSalary() : number {
-        return 10000;
+// No pizza for them
+```
+- Readonly class properties, types properties, parameter properties, variables, object literal properties, accessors and enum members : Must be in `UPPER_CASE`
+```Typescript
+// Class property
+class Pizza{
+    readonly TOMATO: string;
+}
+```
+```Typescript
+// Type property
+type PizzaDough{
+    readonly FLOUR: number;
+}
+```
+```Typescript
+// Parameter property
+function CookingPizza(readonly DEGREES: number, readonly TIME: number){
+    return void
+}
+```
+```Typescript
+// Variable
+const FORK : string = '';
+```
+```Typescript
+// Object literal property
+interface Knife{
+    readonly LENGTH : number; 
+}
+```
+```Typescript
+// Accessor
+get CLIENTCOMMAND(){
+}
+```
+```Typescript
+// Enum members
+enum ingredients{
+    TOMATO = 10
+}
+```
+- Readonly boolean class properties, types properties, parameters properties, object literal properties, accessors and variables: Must be in `UPPER_CASE` and prefixed by an `IS_`
+```Typescript
+// Class property
+class Pizza{
+    readonly IS_TOMATO: boolean;
+}
+```
+```Typescript
+// Type property
+type PizzaDough{
+    readonly IS_FLOUR: boolean;
+}
+```
+```Typescript
+// Parameter property
+function CookingPizza(readonly IS_LONG : boolean){
+    return void
+}
+```
+```Typescript
+// Object literal property
+interface Knife{
+    readonly IS_SHARP : boolean; 
+}
+```
+```Typescript
+// Variable
+const IS_FORK : boolean = true;
+```
+- Class methods, object literal methods, type methods, class properties, type properties, parameter properties, object literal properties and accessors : Must be in `camelCase`
+```Typescript
+// Class method
+class PizzaChief{
+    function makePizza(){
     }
-
 }
 ```
-- Parameters, variables, class properties, type properties, parameter properties and accessors : Must be in snake case.
 ```Typescript
-class Employee {
-
-    getSalary(years_in_enterprise: number) : number {
-        return years_in_enterprise * 10000;
-    }
-
+// Object literal method
+client: {
+    eatingALot : eating(),
 }
 ```
-- Boolean variables, class properties, object literal properties, type properties and parameter properties : Must be in snake case prefixed by “is_”.
 ```Typescript
-class Employee {
-
-    getSalary(years_in_enterprise: number) : number {
-        let is_an_old_person = true;
-        if(is_an_old_person){
-            return years_in_enterprise * 10000 * 10;
-        }
-        else{
-            return years_in_enterprise * 10000 / 2;
-        }
-
-    }
-
+// Type method
+type PizzaDough{
+    mixWaterAndFlour : mix(),
 }
 ```
-- Boolean `const` variables, class properties, object literal properties, type properties, parameter properties and accessors : Must be in upper case prefixed by “IS_”.
 ```Typescript
-class Employee {
-
-    getSalary(years_in_enterprise: number) : number {
-        const IS_AN_OLD_PERSON = true;
-        if(IS_AN_OLD_PERSON){
-            return years_in_enterprise * 10000 * 10;
-        }
-        else{
-            return years_in_enterprise * 10000 / 2;
-        }
-
-    }
-
+// Class property
+class Pizza{
+    pizzaDough: string;
 }
 ```
-- Enum members : Must be in upper case.
 ```Typescript
-enum PersonCharacteristics{
-  SEX;
-  SIZE;
+// Type method
+type PizzaDough{
+    cheeseSlice: string,
 }
 ```
-- Functions, classes, interfaces, type aliases, enums and type parameters : Must be in pascal case.
 ```Typescript
-function WorkProperly(){
-    return false
+// Parameter property
+function CookingPizza(returnPizza: number){
+    return void
 }
 ```
+```Typescript
+// Object literal property
+interface Knife{
+    lengthOfBlade : number; 
+}
+```
+```Typescript
+// Accessor
+get clientOpinion{
+}
+```
+- Boolean class methods, object literal methods, type methods, class properties, type properties, parameter properties, object literal properties and accessors : Must be in `camelCase` and prefixed by an `is`
+```Typescript
+// Class method
+class Pizza{
+    
+}
+```
+- Parameters and variables : Must be in `snake_case`
+- Boolean parameters and variables : Must be in `snake_case` and prefixed by an `is_`
+- Functions, classes, interfaces, type aliases, enums, type parameters and variables which contain functions : Must be in `PascalCase`
 
 ### Relevant rules
 
