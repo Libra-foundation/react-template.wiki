@@ -23,6 +23,7 @@ There are only three installed plugins in our ESLint configuration :
 - [`typescript-eslint`](https://typescript-eslint.io/): This plugin extends ESLint to `*.ts` and `*.tsx` files.
 - [`eslint-plugin-jest`](https://www.npmjs.com/package/eslint-plugin-jest): Plugin to implement more flexible rules on `*.test.*` files (Jest framework file extension). If some rules seem too strict to be applied on `*.test.*` file, open an [issue](https://github.com/Correlatio-company/react-template/issues) and explain why you think it could be better to soften this rule (please write good reasons with justifying documents).
 - [`eslint-plugin-react`](https://www.npmjs.com/package/eslint-plugin-react): Useful plugin with preconfigured react rules. We use the recommended default configuration for this plugin.
+- [`eslint-plugin-eslint-comments`](https://mysticatea.github.io/eslint-plugin-eslint-comments/): Include an extra rule to force developer to comment an ESLint override directives.
 
 If you know some useful plugin to add in this template, open a new discussion in Ideas 😉.
 
@@ -42,7 +43,7 @@ This documentation hold a non-exhaustive list of all rules enabled in this templ
 
 Leading and trailing underscore are always forbidden.
 
-- Class methods, object literal methods and type methods : Must be in camel case.
+- Class methods, object literals properties, object literal methods and type methods : Must be in camel case.
 ```Typescript
 class Employee {
 
@@ -52,7 +53,7 @@ class Employee {
 
 }
 ```
-- Parameters, variables, class properties, object literals properties, type properties, parameter properties and accessors : Must be in snake case.
+- Parameters, variables, class properties, type properties, parameter properties and accessors : Must be in snake case.
 ```Typescript
 class Employee {
 
@@ -108,4 +109,12 @@ enum PersonCharacteristics{
 function WorkProperly(){
     return false
 }
+```
+
+### Relevant rules
+
+ESLint's directives must be comment. This rule was included by [`eslint-plugin-eslint-comments`](https://mysticatea.github.io/eslint-plugin-eslint-comments/) plugin. A short example of how to comment an ESLint directive :
+
+```Typescript
+/* eslint-disable @typescript-eslint/naming-convention -- I'm a comment */
 ```
